@@ -1,3 +1,5 @@
+# Size
+The first consideration for a second revision is the size of the board. The first revision ended up being somewhere in the ballpark of 6x4 inches. Which isn't necessarily big but having a smaller board will be preferable. So for the second revision shrinking the board will be one of the primary goals. Also just consumer PCB manufacturers charge less for 2-layer boards if it is within the 100x100 mm dimension and for 4-layer boards if it is within the 50x50 mm dimensions. I don't think I can make it within the 50x50mm dimension if the DAQ is one complete board( it may be possible if done in many different boards connected like a hat). Regardless if it's possible it will still be worth a shot in trying.
 # USB
 ![usb](https://github.com/WilliamLim781/PCB_practice/assets/113472670/0c692904-11ce-4098-8209-17e8528e2820)
 
