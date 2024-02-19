@@ -9,6 +9,12 @@ Mode 1 seems to be sufficient for what I want to use the LSM6DSO So for that mod
 
 ![lsm6dsoxPCBNotes](https://github.com/WilliamLim781/PCB_practice/assets/113472670/a464a288-80c2-4798-9213-638e8e0a8453)
 
+# SDO/SAO
+this pin is a physical pin that can be used in the I2C configuration to change the address of the sensor
+
+![SDO](https://github.com/WilliamLim781/PCB_practice/assets/113472670/f1df68d2-6a17-4e30-a7d0-8a14a904ac19)
+for SPI the SDO pin just becomes the slave data out pin (MISO)
+
 
 # Resources
 
