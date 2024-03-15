@@ -7,3 +7,7 @@ The picture just shows the logic of Boot0. Most of my designs do not contain a B
 # pcb
 
 This is the basic iteration of how to wire a BOOT0 circuit. the use of an SPDT switch to select between GND and 3.3V to select either flash or bootloader. When you select the 3.3 V you select the bootloader built-in the MCU and run the built-in program. When you select GND you select the custom program that you flash to the MCU.
+
+# Note
+
+Boot0 can pretty much be bypassed if the board is programmed via SWD. This means that the state of Boot0 doesn't really matter if you want to program SWD. This means if SWD is the main form of programming, Boot0 can permanently be tied to the ground (main flash memory).
