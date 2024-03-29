@@ -127,6 +127,37 @@ GPIO8  -> PD15
 GPIO9  -> PD14
 GPIO10 -> PD13
 
+### Analog 
+
+analog pins are rather straightforward to connect as well. You just have a trace connected directly to the MCU and a connector. This revision contains 8 analog pins that are split in half. 4 analog pins are connected to a 6-pin Molex connector. The reason for splitting them is because there was already a use case for 4 of the analog pins which was for the linear potentiometers. For the sake of uniformity, I made 8 analog pins and had the other four go to another Molex connector. Also, 4 of the analog pins are connected to the first ADC, and the other four are connected to the second ADC.
+
+for the first ADC (ADC1 in cubeIDE)
+
+IN14 -> PC4
+IN15 -> PC5
+IN8  -> PB0
+IN9  -> PB1
+
+for the second ADC ( ADC2 in cubeIDE)
+
+
+IN4  -> PA4
+IN5  -> PA5
+IN6  -> PA6
+IN7  -> PA7
+ 
+
+
+
+# miscellaneous
+
+### AMS1117
+this is an LDO Voltage regulator with a 3.3v 1A output. The input is paired with a 10uF decoupling capacitor and the output has a 22uF decoupling capacitor. The values for these decoupling capacitors are taken straight from the datasheet of the voltage regulator. In addition, At the output of the voltage regulator, There is a resistor and LED to indicate that the voltage regulator is outputting power. Basically, it is a power 
+LED.
+
+### Back voltage and back feeding
+
+since there are multiple USBs that could potentially power the Board  Schottky diodes are used to prevent any back voltage or back feeding. all 5V are connected to a plane so when one USB is powered it powers the whole plane. Using a diode in series with the Vbus essentially allows only one USB to power the plane. This occurs because if one USB powers the plane then the diode of the unplugged USB cannot generate the required forward voltage to turn on the diode even when plugged in.
 
 # Rescources
 https://www.st.com/resource/en/application_note/an4488-getting-started-with-stm32f4xxxx-mcu-hardware-development-stmicroelectronics.pdf ( page 46 contains the Vcap values, page 9 for decoupling capacitor guidelines) 
